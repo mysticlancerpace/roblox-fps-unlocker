@@ -1,0 +1,57 @@
+# FPS Unlocker for Roblox
+
+> FPS Unlocker for Roblox is a free, open-source Roblox FPS unlocker for Windows 10 and 11 that sets the Roblox frame cap to your monitor's refresh rate in one click, keeps it after Roblox updates and fixes lag in busy servers.
+
+FPS Unlocker for Roblox (repo name `roblox-fps-unlocker`) is a desktop app for Roblox players on Windows with a 120, 144, 165 or 240 Hz monitor. Roblox ships with a 60 FPS frame cap. In 2024 Roblox added a Maximum Frame Rate option to its in-game settings on PC, with fixed steps up to 240. The app writes the frame cap to the same place that option saves it, `FramerateCap` in `%LOCALAPPDATA%\Roblox\GlobalBasicSettings_13.xml`, so any value from your monitor (for example 165 or 175) can be used. Roblox must be closed when the cap is applied, because it overwrites the file when it closes.
+
+Since 29 September 2025 Roblox reads only an allowlist of fast flags from `ClientAppSettings.json`, and the old frame-rate flag (`DFIntTaskSchedulerTargetFps`) is not on it. The app therefore does not use fast flags for the frame cap. It uses only allowlisted flags for its lag fixes (texture quality, far-away detail, grass distance, skip shadows, graphics API, MSAA), written to the current `Versions\version-…\ClientSettings\ClientAppSettings.json`. Each Roblox update installs into a new version folder, so a tray watcher re-applies the lag fixes there and checks the cap.
+
+It does not open the Roblox process, inject DLLs, read or write memory or touch the Hyperion anti-cheat. It cannot fix network lag (high ping, rubber-banding) or a slow game server. When Bloxstrap is found, it leaves fast flags to Bloxstrap and only sets the frame cap. The built-in Maximum Frame Rate option is good on its own; if your monitor's refresh rate is one of its steps and you do not need lag fixes, you may not need this app.
+
+## Key facts
+
+- Price: free, no ads, no account
+- License: MIT (open source)
+- Platforms: Windows 10 (1909+) and Windows 11, x64; Roblox Player from roblox.com or via Bloxstrap; the Microsoft Store version of Roblox can use the frame cap only, not lag fixes. No Mac, mobile or console version
+- Version: 1.0.0; installer (with tray watcher), portable .zip, SHA-256 checksums; winget and Scoop submitted after 1.0.0; about 9 MB
+- Privacy: no telemetry; the only network call is the update check
+- Files it changes: `%LOCALAPPDATA%\Roblox\GlobalBasicSettings_13.xml` (`FramerateCap`) and `%LOCALAPPDATA%\Roblox\Versions\version-…\ClientSettings\ClientAppSettings.json` (allowlisted flags only)
+- Never: opens the Roblox process, injects DLLs, edits memory, touches Hyperion
+- Anti-cheat: it only changes Roblox's own settings files, the same thing the in-game menu does. No third-party tool can promise anything on Roblox's behalf, and the project never claims to be "ban-proof" or "undetectable"
+- Frame cap limit: 240 is the highest value Roblox officially supports at time of writing; Max removes the cap in the file, but recent versions may still stop at 240
+- Built with: Tauri 2, Rust, TypeScript, PresentMon
+- Not affiliated with, endorsed by or sponsored by Roblox Corporation
+
+## Features
+
+- One-click frame cap: 120, 144, 165, 240 or Max, defaulting to your monitor's refresh rate read from Windows
+- Kept after Roblox updates: the tray watcher detects the new `version-…` folder, re-applies lag fixes and checks the cap
+- Lag fixes with allowlisted flags only: texture quality (Low, Auto, High), far-away detail, grass distance, skip shadows, graphics API (DirectX 11 or Vulkan), forced MSAA off
+- Pause background apps (OneDrive sync, game launchers, updaters) while Roblox is open
+- Before and after FPS test (30 or 60 seconds) with PresentMon: average FPS, 1% low, frame time
+- Finds every Roblox install: Roblox Player, Bloxstrap, Microsoft Store version
+- Backups before every change, original settings kept forever, one-click restore, optional restore on uninstall
+
+## Common questions
+
+- How to get more than 60 FPS in Roblox? — Close Roblox, open FPS Unlocker, keep the suggested value (your monitor's refresh rate) and click Unlock. Without the app: Esc → Settings → Maximum Frame Rate, and pick the highest step your monitor supports.
+- Is a Roblox FPS unlocker bannable? — No third-party tool can promise that on Roblox's behalf, but this one only changes Roblox's own settings files: the frame cap the in-game menu also saves and fast flags on Roblox's public allowlist. Nothing is injected and Hyperion is not touched.
+- Does it touch Hyperion / Byfron anti-cheat? — No. The app does not open the Roblox process; it writes files while Roblox is closed and reads frame timing from Windows with PresentMon during an FPS test.
+- Can Roblox go above 240 FPS? — Not dependably. 240 is the highest value Roblox officially supports at time of writing; for 360 Hz and 480 Hz monitors, 240 is the dependable choice.
+- Why is Roblox still stuck at 60 FPS after unlocking? — Usually Windows runs the monitor at 60 Hz, VSync or a frame limiter is on in the GPU control panel, the laptop is on battery saver, Roblox was open while you applied, or you changed Maximum Frame Rate in game afterwards.
+- Do fast flags still work in Roblox? — Only the ones on Roblox's allowlist (since 29 September 2025). The old FPS flag is not on it.
+- Where is the Roblox frame cap saved? — In `%LOCALAPPDATA%\Roblox\GlobalBasicSettings_13.xml` (`FramerateCap`), not in `ClientAppSettings.json`.
+- Why did my Roblox settings reset after an update? — Roblox installs each update into a new `version-…` folder and removes the old one with your `ClientAppSettings.json`; the app's tray watcher re-applies your lag fixes.
+- Will this fix lag in Roblox? — Yes, if the lag comes from your PC (low FPS in busy servers, video memory running out, background apps). It cannot fix network lag or a slow server.
+- Is there a version for Mac, mobile or Xbox? — No, it is Windows only.
+- How do I undo everything? — Open Backups, select Original settings and click Restore this backup, or click Reset Roblox to its defaults.
+
+## Links
+
+- [README](https://github.com/mysticlancerpace/roblox-fps-unlocker#readme): full description, comparison with the in-game setting, myths, FAQ
+- [Download](https://github.com/mysticlancerpace/roblox-fps-unlocker/releases/latest): latest release (installer, portable .zip, SHA-256 checksums)
+- [README en español](https://github.com/mysticlancerpace/roblox-fps-unlocker/blob/main/README.es.md): Spanish version
+- [README بالعربية](https://github.com/mysticlancerpace/roblox-fps-unlocker/blob/main/README.ar.md): Arabic version (right-to-left)
+- [README हिन्दी में](https://github.com/mysticlancerpace/roblox-fps-unlocker/blob/main/README.hi.md): Hindi version
+- [README 简体中文版](https://github.com/mysticlancerpace/roblox-fps-unlocker/blob/main/README.zh-CN.md): Simplified Chinese version
+- [README ภาษาไทย](https://github.com/mysticlancerpace/roblox-fps-unlocker/blob/main/README.th.md): Thai version
