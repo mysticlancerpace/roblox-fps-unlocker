@@ -1,0 +1,66 @@
+name: Bug report
+description: Something isn't working in FPS Unlocker for Roblox
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please search [existing issues](https://github.com/mysticlancerpace/roblox-fps-unlocker/issues) first.
+        **Still stuck at 60 FPS?** Check the FAQ first: monitor refresh rate in Windows, VSync or a frame limiter in the graphics driver, battery saver, Roblox open while applying.
+        Tip: *Settings → Copy diagnostics* fills most fields below. It contains no personal data and no Roblox account information.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Steps to reproduce, what you expected and what you got.
+      placeholder: "1. Unlock 240 FPS  2. Roblox updates  3. Lag fixes are gone after the update"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [Unlock (frame cap), Lag fix, Pause background apps, FPS test, Installs / keep after updates, Backups / restore, Settings, Installer / app updates, Other]
+    validations:
+      required: true
+  - type: dropdown
+    id: install
+    attributes:
+      label: How is Roblox installed?
+      options: [Roblox Player from roblox.com, Bloxstrap, Another bootstrapper, Microsoft Store, Not sure]
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Windows version
+      options: [Windows 11, Windows 10]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: FPS Unlocker version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: roblox
+    attributes:
+      label: Roblox version folder (Installs screen)
+      placeholder: "version-8e1d6a4c3b2f9071"
+  - type: input
+    id: hw
+    attributes:
+      label: GPU / CPU / monitor
+      placeholder: "RTX 3060 · Ryzen 5 5600 · 240 Hz"
+  - type: input
+    id: fps
+    attributes:
+      label: FPS test before and after (if you ran it)
+      placeholder: "Avg 60 → 212, 1% low 49 → 141"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Diagnostics / log
+      render: shell

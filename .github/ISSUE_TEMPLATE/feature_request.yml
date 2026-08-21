@@ -1,0 +1,25 @@
+name: Feature request
+description: Suggest a lag fix, setting or improvement for FPS Unlocker for Roblox
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      placeholder: "In big servers my FPS drops to 40 when…"
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: If it is a new lag fix, say which setting, allowlisted fast flag or Windows option it changes, where Roblox documents it, and how to undo it.
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues and Discussions
+          required: true
+        - label: The idea only changes Roblox settings files (allowlisted flags) or Windows options. No injection, no memory access, no Roblox program file changes, nothing that interacts with Hyperion.
+          required: true

@@ -1,0 +1,11 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Discord — setup help
+    url: https://github.com/DISCORD_INVITE
+    about: Quickest way to get help when Roblox is still stuck at 60 FPS.
+  - name: Ideas and votes
+    url: https://github.com/mysticlancerpace/roblox-fps-unlocker/discussions/categories/ideas
+    about: Suggest and upvote ideas from the community.
+  - name: Security vulnerability
+    url: https://github.com/mysticlancerpace/roblox-fps-unlocker/security/advisories/new
+    about: Please report security issues privately.
