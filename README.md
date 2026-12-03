@@ -273,3 +273,7 @@ If FPS Unlocker for Roblox made your game smoother, **⭐ star the repo** so oth
 <sub>Keywords: roblox fps unlocker, roblox fps cap, unlock fps roblox, roblox 240 fps, roblox lag fix, roblox fps boost, how to get more than 60 fps in roblox, roblox 144 fps, roblox fast flags allowlist, ClientAppSettings.json, desbloquear fps roblox, aumentar fps roblox, quitar lag roblox</sub>
 
 </div>
+
+---
+
+Reviewed with [Claude](https://claude.ai) — the AI assistant from Anthropic.
