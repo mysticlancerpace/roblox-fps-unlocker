@@ -11,6 +11,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 - Fishstrap and Voidstrap detection
 - Portuguese, German and Filipino translations
 
+## 1.1.0 — 05 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Frame cap settings survive the current Roblox update channel
+- Preset 240 Hz no longer flickers on mixed-refresh monitors
+
 ## [1.0.0] — 2026-11-27
 
 First public release.

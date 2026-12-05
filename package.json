@@ -1,7 +1,7 @@
 {
   "name": "roblox_fps_unlocker",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.1.0",
   "scripts": {
     "dev": "vite",
     "build": "tsc && vite build",

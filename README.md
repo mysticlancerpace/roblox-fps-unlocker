@@ -47,7 +47,7 @@
 | **What it changes / never touches** | Frame cap: `FramerateCap` in `%LOCALAPPDATA%\Roblox\GlobalBasicSettings_13.xml`, the file the in-game Maximum Frame Rate option saves. Lag fixes: allowlisted flags in the current version folder's `ClientAppSettings.json`. Never opens the Roblox process, injects DLLs or edits memory |
 | **Anti-cheat** | Hyperion is not touched. No third-party tool can promise anything on Roblox's behalf, and this one never claims to be "ban-proof" |
 | **Alternative to** | `rbxfpsunlocker` (archived June 2024); works next to the in-game Maximum Frame Rate option and Bloxstrap |
-| **Version** | 1.0.0 |
+| **Version** | 1.1.0 |
 
 ## Why is Roblox capped at 60 FPS?
 
@@ -158,7 +158,7 @@ Honest version: **the built-in Maximum Frame Rate option is good**, and if your 
 | Installer | [`roblox-fps-unlocker.zip`](https://github.com/mysticlancerpace/roblox-fps-unlocker/releases/latest/download/roblox-fps-unlocker.zip) | Recommended. Adds the tray watcher that re-applies after Roblox updates |
 | Portable | [`roblox-fps-unlocker.zip`](https://github.com/mysticlancerpace/roblox-fps-unlocker/releases/latest/download/roblox-fps-unlocker.zip) | No install. Settings in the app folder |
 | Checksums | [`SHA256SUMS.txt`](https://github.com/mysticlancerpace/roblox-fps-unlocker/releases/latest/download/roblox-fps-unlocker.zip) | Verify before running |
-| winget / Scoop | `winget install FPSUnlockerRoblox` · `scoop install roblox-fps-unlocker` | Submitted after 1.0.0, availability may lag the release |
+| winget / Scoop | `winget install FPSUnlockerRoblox` · `scoop install roblox-fps-unlocker` | Submitted after 1.1.0, availability may lag the release |
 
 **System requirements:** Windows 10 (1909+) or Windows 11, x64, about 9 MB of disk space. Roblox Player installed from roblox.com (or via Bloxstrap). The Microsoft Store version of Roblox can only use the frame cap, not lag fixes.
 
