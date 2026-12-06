@@ -11,6 +11,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 - Fishstrap and Voidstrap detection
 - Portuguese, German and Filipino translations
 
+## 1.2.0 — 06 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Settings survive the December Roblox update channel
+- Presets apply correctly on 360 Hz monitors
+
 ## 1.1.0 — 05 December 2026
 
 A maintenance release.
