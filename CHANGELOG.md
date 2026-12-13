@@ -3,6 +3,15 @@
 All notable changes to **FPS Unlocker for Roblox — free Roblox FPS unlocker and lag fix for Windows** are documented here.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and the project uses [Semantic Versioning](https://semver.org/).
 
+## 1.3.0 — 13 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Cap settings survive the platform update channel
+- Presets apply correctly on 360 Hz monitors
+
 ## 1.2.9 — 10 December 2026
 
 A maintenance release.
